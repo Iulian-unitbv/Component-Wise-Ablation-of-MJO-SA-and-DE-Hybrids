@@ -38,7 +38,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from mjo_sa import MJOResult
+from algorithms.mjo_sa import MJOResult
 
 _EPS = 1e-12
 
