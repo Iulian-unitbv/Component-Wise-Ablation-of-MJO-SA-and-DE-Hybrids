@@ -29,7 +29,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from benchmarks.benchmarks_fct import ackley, griewank, rastrigin, rosenbrock, sphere, zakharov
+from benchmarks.benchmarks_classical import ackley, griewank, rastrigin, rosenbrock, sphere, zakharov
 
 __all__ = ["BENCHMARKS_EXTRA", "stress_suite", "dixon_price_optimum",
            "shifted_rotated"]

@@ -39,7 +39,7 @@ import time
 
 import numpy as np
 
-from benchmarks.benchmarks_fct import BENCHMARKS
+from benchmarks.benchmarks_classical import BENCHMARKS
 from benchmarks.benchmarks_extra import BENCHMARKS_EXTRA, stress_suite
 from algorithms.mjo_paper import MJOPaper
 from algorithms.mjo_sa import MJOSA

@@ -30,7 +30,7 @@ import time
 
 import numpy as np
 
-from benchmarks.benchmarks_fct import BENCHMARKS
+from benchmarks.benchmarks_classical import BENCHMARKS
 from benchmarks.benchmarks_extra import BENCHMARKS_EXTRA, stress_suite
 from benchmarks.benchmarks_mo import BF_SUITE, ENVIRONMENTS, environment, scalarize
 from algorithms.mjo_paper import MJOPaper
